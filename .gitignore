@@ -1,0 +1,32 @@
+# Unreal Engine
+MALEDICTION/Binaries/
+MALEDICTION/Build/
+MALEDICTION/DerivedDataCache/
+MALEDICTION/Intermediate/
+MALEDICTION/Saved/
+MALEDICTION/.vs/
+MALEDICTION/Plugins/UnrealMCP/Binaries/
+MALEDICTION/Plugins/UnrealMCP/Intermediate/
+MALEDICTION/*.sln
+MALEDICTION/UpgradeLog.htm
+
+# Python / MCP
+unreal-mcp/Python/.venv/
+unreal-mcp/Python/__pycache__/
+unreal-mcp/Python/*.log
+unreal-mcp/**/__pycache__/
+*.pyc
+*.pyo
+
+# Claude local settings (keep project settings, ignore local overrides)
+.claude/settings.local.json
+
+# unreal-mcp is a third-party dependency (github.com/chongdashu/unreal-mcp)
+# tracked separately — run: git clone https://github.com/chongdashu/unreal-mcp
+# Local modifications: unreal_mcp_server.py (30s timeout), editor_tools.py (scale + static_mesh params)
+unreal-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

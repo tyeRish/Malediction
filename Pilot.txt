@@ -1,0 +1,45 @@
+Game idea and parameters 
+----------------------------
+I want to make a game what I need first is you to suggest some things to me   
+ - I want you to be able to write the code needed for the game, so a setup that has you mostly integrated would be best
+ - Utilizing you to generate the models and level for the game would be ideal
+ - I would like to be able to leverage AI as much as possible, my goal is to be the creative director, and tester of the product 
+
+I want to make a multiplayer game, I want it to have really good lighting and environment feel is important. It will be a horror co-op game where a team of 2-4 players (will likely need to be able to be playable by solo players for retention purposes) will be tasked with identifying fighting, and banishing a demonic entity. I dont want typical horror game where the ghosts are predictable and once they touch you once you're dead. how i see the game play loop going: 
+ - Phase 1: Discovery, you are trying to discover the entity, exploring the area and while doing so the entity is discovering you, doing subtle things to judge responses from the players to figure out what scares them and adapt
+ - phase 2: Setup, once the players have agreed they think they know what type of entity they are dealing with they can start to setup the area for the battle, ie placing wards, salt, barracades, opening up walls for movement, setting up medical areas to heal, the entity will be dormant during this phase but basically compiling what it learned and designing its pathing/behvior 
+ - phase 3: The battle, this is where the entity starts to attack and try to kill the players, but it also wants to not pass on so it wont just ruthlessly onslaught as players will have abilities to weaken, attack and defend against it
+ - phase 4: banishment, once the entitity is weakend enough you can perform a banish, but doing so opens a gate to hell and there needs to be some sort of interactive event thats rewarding that occurs during this.
+ - phase 5: loot, pick up unused gear and haul it to extraction to save money, earn money in the shop
+
+What will make the game loop enticing is the AI will always act differently, the destructable environments and what gadgets you bring in with you as you get more and more better gear the entity will need to be more and more careful and precises with its attacks and abilities. 
+
+I would start out for simplicity just getting one level built, one monster (entity) and one player class to choose from.
+
+My ideas for where I want to go with the game is to have 5-10 different levels, and be regularily adding entities to the game, the entitties will have confinements about what they are able to do within their rulesets, but they neeed to be able to be placed into a level and be able to learn it and adapt to it and events around it. This is basically man vs machine but in a relateable organic form factor of man vs demon. 
+
+I also want the entities to be a little bit show boaty and have fun messing with the players ie. itll be standing in a room and the players will see it, it know they can see them it waits dramatically and then snaps its head back to stare at them all wide eyed and crazy before slamming the door and going invisible. or if a player is looking up the stairs its standing at the top and folds backwards and starts crawling upside down towards the player, and it can hurt them so they have to run, but they cant really hurt it yet until they know what kind of entitity it is, because if they use the wrong hex, or wrong ability it could supercharge or set off the entitty into phase 3 missing out on phase 2 and make the game next to impossible. but like it would be funny if the entity messes with the players while setting up, like it willl be leaning around a corner looking at you and then keep you on a chase following it trying to waste your time, or you are looking through stuff, and you close the medicine cabinet in the bathroom and you see it in the reflection behind you, that type of classic horror stuff, but i want the entity to decide to do that stuff to be guaging the players.
+
+possibly in future version players can wear heartbeat sensors for a more interactive and scary experience, perhaps also building the game from ground up to eventuall add VR support
+
+There needs to be roles and classes, but not strict to the point you have to have all the roles to complete the game, going into more expert difficulties its highly recommended but not needed
+
+classes will be things like
+ - a psychic who uses tarot cards to set hexes, see the ghost when its invisible, more of a tracker/hunter class
+ - a shaman/or the indenous equivalent that uses sage, and chants to demoralize the entity and cleanse areas preventing the entity from the area defense/tank type class
+ - A Dr who specializes in medical equipment and healing his role is obvious
+ - a military tech who has the gear to monitor movement from a central hub, can set up zones, sensors, cameras and has special plasma tech to hurt and attack the entitties 
+
+all 4 will need abilities for attack, defense but some will just be better at things than others
+
+My biggest concern is I really want the game to be immersive and look photo realistic, and it needs to be gorey, like the entity can dismember parts of the players, and it can do that as a tactic to bait the others, like take the legs off of a player once its strong enough and pissed off enough to bait the other players into saving their teammate.. the entity at first should just want them gone, but as the players hurt it and try to banish it then it gets more and more angry and more and more powerful, like i think the gore should ramp up if you try to banish it before its weak enough.
+
+I eventually would like there to be a shop you can buy gear and upgrades for, each hero has access to the same shop doesn't need to be hero specific.. actually lets not call them heroes they will be hunters. I would like the hunters gear to be customizable but not the hunters themselves.
+
+I would like there to be a significant reward system in place
+ - The less damage you do to the area the more the client who hired you will pay out
+ - The entity will drop different plasmas or somesort of demonic spiritual thing that the players want becasue they can use it to enhance their gear with special abilities which affect game play loops
+ - The More pissed off you get an entitty before its banished will increase the drop rarity and amount after it finishes banishing, like a low tier item will embue boots with comfort so you can run a bit longer, a high tier item might increase the aoe of an item like sage. 
+ - the reward system need to be addicting and make the players more dilegent in their efforts to follow the gameplay loop, giving the entity more of a fighting chance
+
+ - In a previous session We've already decided on: UE5.5, C++, EOS for multiplayer, Git/GitHub for version control, project is called MALEDICTION. Ready to start building.
